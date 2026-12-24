@@ -184,7 +184,7 @@
       <path d="${d}" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
       <path d="M${pad} ${base} H${width - pad}" stroke="var(--ink)" stroke-width="3"/>
       <path d="M${t} ${high} V${base}" stroke="var(--ink)" stroke-width="2" stroke-dasharray="3 6"/>
-      <g class="fm-ticks" stroke="var(--ink)" stroke-width="2">${ticks}<text x="${t}" y="${high - 10}" text-anchor="middle">No stripes here</text><text class="fm-title" x="0" y="16">Spectrum of glowing hydrogen</text></g>
+      <g class="fm-ticks" stroke="var(--ink)" stroke-width="2">${ticks}<text x="${t}" y="${high - 10}" text-anchor="middle">No stripes here</text><text class="fm-title" x="0" y="16">Example spectrum</text></g>
       <g class="fm-marker"><path d="M0 ${high - 6} V${H - 22}" stroke="var(--burgundy)" stroke-width="4"/><circle r="8" fill="var(--burgundy)" stroke="var(--cream)" stroke-width="3"/></g>`;
   }
   function moveMarker(w) {
@@ -200,8 +200,8 @@
     const stripes = Math.round(Math.abs(w - MODEL.tuned) * MODEL.stripesPerAngstrom);
     drawOptics(w, bright); drawDetector(w, bright); moveMarker(w);
     const seen = stripes ? 'stripes are' : 'even glow is';
-    const light = bright > .6 ? `Hydrogen glows brightly here, so the ${seen} bright.`
-      : bright > .15 ? `Hydrogen glows weakly here, so the ${seen} faint.` : 'There is almost no light here, so the detector is nearly dark.';
+    const light = bright > .6 ? `The example spectrum is bright here, so the ${seen} bright.`
+      : bright > .15 ? `The example spectrum is faint here, so the ${seen} faint.` : 'There is almost no light here, so the detector is nearly dark.';
     const pattern = stripes ? `The two beams arrive at different angles and make about ${stripes} ${stripes === 1 ? 'stripe' : 'stripes'}.` : 'The two beams line up exactly, so there are no stripes.';
     note.innerHTML = `<strong>${w.toFixed(1)} Å</strong> ${pattern} ${light}`;
     slider.setAttribute('aria-valuetext', `${w.toFixed(1)} angstroms. ${pattern} ${light}`);

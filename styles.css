@@ -25,16 +25,36 @@ body { margin: 0; }
 .cm-button sub { font-size: .7em; line-height: 0; }
 .papers-list { margin-top: var(--space-4); }
 .papers-note { margin-top: 26px !important; }
-.outreach { gap: 48px var(--space-5); align-items: center; }
-.outreach .placeholder { aspect-ratio: 4 / 3; }
+.outreach { grid-template-columns: minmax(0, 1fr); gap: 48px var(--space-5); align-items: center; }
 .outreach .cm-lede { margin-top: 26px; }
-.outreach .cm-lede + p { margin-top: 30px; max-width: 540px; }
+.outreach .cm-lede + p { margin-top: var(--space-2); }
+.outreach .cm-button { margin-top: var(--space-3); }
+@media (min-width: 1000px) { .outreach { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); column-gap: 48px; } }
 .nowrap { white-space: nowrap; }
+.about-text > p:not(.cm-lede) { margin-top: var(--space-2); max-width: 490px; text-wrap: balance; }
+.about-text > .cm-lede { margin-top: var(--space-3); }
+/* photo with its caption below, on the section's own color */
+.photo-figure { display: flex; flex-direction: column; margin: 0; }
+.photo-figure img { display: block; width: 100%; height: auto; object-fit: cover; }
+.photo-figure figcaption { padding: 12px clamp(20px, 2vw, 28px); text-wrap: pretty; }
+.outreach .photo-figure img { flex: none; aspect-ratio: 4 / 3; }
+.about-photo img { aspect-ratio: 6 / 7; object-position: 52% 30%; }
+.launch-photo img { aspect-ratio: 4 / 5; object-position: 50% 75%; }
+@media (min-width: 881px) {
+  .photo-figure img { flex: 1 1 0; min-height: 0; aspect-ratio: auto; }
+  .about-photo { min-height: 600px; }
+  .about-photo + .feature-text { align-self: center; }
+  /* a narrower photo column keeps both the rocket and the crowd in view */
+  .launch-split { grid-template-columns: minmax(0, 1fr) min(50%, 560px); }
+  .launch-photo { min-height: 720px; }
+  .launch-split > .feature-text { align-self: center; }
+}
 .goals { position: relative; }
 .goals > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .goals > .cm-wrap { position: relative; }
-.bio { margin-top: 34px; max-width: 600px; }
-.bio p + p { margin-top: var(--space-1); }
+.not-found { min-height: 100vh; }
+.not-found .cm-lede { margin-top: var(--space-3); }
+.not-found .cm-button { margin-top: var(--space-3); }
 
 /* SHIMCO */
 .shimco-hero { position: relative; min-height: 760px; overflow: hidden; }
@@ -76,7 +96,6 @@ body { margin: 0; }
 .fl-atom { fill: var(--cream); font-size: 19px; font-weight: 800; }
 .fl-caption { min-height: 3.1em; font-size: 18px; }
 .fl-caption strong { font-weight: 800; }
-.what-i-do { padding-bottom: 48px; }
 .photo-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
 .photo-row > div { height: 400px; }
 
@@ -92,6 +111,7 @@ body { margin: 0; }
   .shimco-hero .cm-lede { max-width: min(520px, 36vw); } /* stays clear of the artwork */
 }
 @media (max-width: 760px) {
+  .wide-only { display: none; }
   .fl-stage { grid-template-columns: minmax(0, 1fr); gap: var(--space-2); }
   .fl-stage .fl-scene { font-size: 30px; }
   .fl-caption { min-height: 7.8em; }

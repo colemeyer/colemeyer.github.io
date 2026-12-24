@@ -5,7 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>SHIMCO | Cole Meyer</title>
     <meta name="description" content="SHIMCO is a sounding rocket spectrometer built to catch ultraviolet light from molecular hydrogen in the Rho Ophiuchi cloud.">
-    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="../images/favicon.ico" sizes="48x48">
+    <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Cole Meyer">
+    <meta property="og:title" content="SHIMCO | Cole Meyer">
+    <meta property="og:description" content="SHIMCO is a sounding rocket spectrometer built to catch ultraviolet light from molecular hydrogen in the Rho Ophiuchi cloud.">
+    <meta property="og:url" content="https://colemeyer.github.io/pages/shimco.html">
+    <meta property="og:image" content="https://colemeyer.github.io/images/social-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Cole Meyer, far-ultraviolet instruments for astrophysics">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
     <link rel="stylesheet" href="../tokens.css">
     <link rel="stylesheet" href="../components/bundle.css">
@@ -17,10 +28,10 @@
     <div class="cm-wrap">
         <nav class="cm-nav" aria-label="Main">
             <a href="../index.html">Cole Meyer</a>
+            <a href="../index.html#about">About</a>
             <a href="../index.html#research">Research</a>
             <a href="../index.html#explainers">Explainers</a>
             <a href="../index.html#papers">Papers</a>
-            <a href="../index.html#about">About</a>
         </nav>
         <h1 class="cm-page-title">SHIMCO</h1>
         <p class="cm-lede">A sounding rocket spectrometer built to catch ultraviolet light from molecular hydrogen in the Rho Ophiuchi cloud.</p>
@@ -76,7 +87,7 @@
                 <svg class="fm-optics" role="img" aria-label="Beam paths through the spectrometer. A grating splits the light into two beams that circle the mirrors in opposite directions, return to the grating, and overlap on the detector."></svg>
                 <canvas class="fm-detector" role="img" aria-label="Detector image"></canvas>
             </div>
-            <svg class="fm-spectrum" role="img" aria-label="Example spectrum of glowing hydrogen, with bright lines at 1578 and 1608 angstroms and a marker at the chosen wavelength"></svg>
+            <svg class="fm-spectrum" role="img" aria-label="Example spectrum, with bright lines at 1578 and 1608 angstroms and a marker at the chosen wavelength"></svg>
             <input type="range" id="fm-wavelength" aria-label="Wavelength">
             <p class="fm-readout"></p>
             <div class="explainer-actions">
@@ -89,25 +100,9 @@
     </div>
 </section>
 
-<section class="cm-band what-i-do">
-    <div class="cm-wrap"><h2 class="cm-heading">What I do</h2></div>
-</section>
-<section class="cm-tiles">
-    <div class="on-red-deep"><h3>Decide what it can see</h3><p>I wrote the sensitivity model and noise budget that connect a faint cloud to a detection.</p></div>
-    <div class="on-orange"><h3>Choose where to point</h3><p>I used archival ultraviolet sky maps and hydrogen models to rank targets across the whole sky.</p></div>
-    <div class="on-burgundy"><h3>Model the detector</h3><p>I simulate the camera’s noise photon by photon, and I built the method that rejects cosmic rays.</p></div>
-    <div class="on-plum"><h3>Build and align it</h3><p>I’ll lead much of the optical fabrication, assembly, and alignment.</p></div>
-</section>
-<section class="photo-row">
-    <div class="placeholder on-yellow">Assembly photo</div>
-    <div class="placeholder on-sand">Grating photo</div>
-    <div class="placeholder on-orange">Team photo</div>
-</section>
-
 <section class="cm-band">
-    <div class="cm-wrap row">
-        <h2 class="cm-heading">Next: two bands at once</h2>
-        <a href="../index.html#research">All research</a>
+    <div class="cm-wrap">
+        <a href="../index.html#research" class="cm-button cm-button--outline">Back to all research</a>
     </div>
 </section>
 </main>
@@ -115,11 +110,10 @@
 <footer class="cm-footer on-plum">
     <div class="cm-wrap">
         <span>Cole Meyer</span>
-        <!-- Placeholders: add an href to ADS and ORCID when the addresses are ready. -->
         <a href="mailto:cmmeyer@arizona.edu">cmmeyer@arizona.edu</a>
         <a href="../files/CV.pdf">CV</a>
-        <a>ADS</a>
-        <a>ORCID</a>
+        <a href="https://scixplorer.org/search?q=orcid%3A0009-0006-2781-3484&amp;sort=date+desc">ADS</a>
+        <a href="https://orcid.org/0009-0006-2781-3484">ORCID</a>
         <a href="https://github.com/colemeyer">GitHub</a>
     </div>
 </footer>
