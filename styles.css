@@ -25,6 +25,37 @@ body { margin: 0; }
 .cm-button sub { font-size: .7em; line-height: 0; }
 .papers-list { margin-top: var(--space-4); }
 .papers-note { margin-top: 26px !important; }
+
+/* Talks carousel */
+#talks { overflow: hidden; }
+.talks-controls { display: flex; align-items: center; gap: 12px; }
+.talks-controls[hidden], .talk-play[hidden] { display: none; }
+.talks-count { margin-right: 10px; font-weight: 700; }
+.talks-controls .cm-button { width: 50px; padding: 0; display: grid; place-items: center; }
+.talks-controls .cm-button:disabled { background: transparent; border-color: var(--cream); color: var(--cream) !important; opacity: .45; cursor: default; }
+.talks-controls svg { width: 24px; fill: none; stroke: currentColor; stroke-width: 3.5; }
+.talks-track { list-style: none; display: flex; gap: var(--space-3); margin: var(--space-4) 0 0; padding: 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; position: relative; }
+.talks-track::-webkit-scrollbar { display: none; }
+.talk { flex: 0 0 min(88%, 760px); scroll-snap-align: start; }
+.talk-screen { position: relative; aspect-ratio: 16 / 9; background: var(--ink); overflow: hidden; }
+.talk-screen > *, .talk-play img { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.talk-play img { object-fit: cover; transition: transform .35s; }
+.talk-play:hover img { transform: scale(1.03); }
+.talk-play span { position: absolute; left: 0; bottom: 0; width: 76px; height: 76px; display: grid; place-items: center; background: var(--yellow); color: var(--ink); }
+.talk-play:hover span { background: var(--cream); }
+.talk-play:focus-visible { outline-offset: -6px; }
+.talk-play svg { width: 34px; fill: currentColor; }
+.talk-text { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; margin-top: 20px; }
+.talk h3 { font-size: clamp(19px, 1.8vw, 25px); line-height: 1.28; font-weight: 700; letter-spacing: -.015em; }
+.talk h3 a { text-decoration: none; }
+.talk h3 a:hover { text-decoration: underline; }
+.talk-play--away img { object-position: 50% 100%; }
+.talk-play--away span { width: auto; height: auto; min-height: 50px; padding: 12px 20px; font-size: 17px; font-weight: 800; background: var(--cream); }
+.talk-play--away:hover span { background: var(--yellow); }
+.talk p { margin-top: 8px; font-size: 17px; }
+.talk time { font-weight: 800; font-size: clamp(24px, 3vw, 44px); letter-spacing: -.035em; color: var(--yellow); }
+@media (prefers-reduced-motion: reduce) { .talk-play img { transition: none; } }
+
 .outreach { grid-template-columns: minmax(0, 1fr); gap: 48px var(--space-5); align-items: center; }
 .outreach .cm-lede { margin-top: 26px; }
 .outreach .cm-lede + p { margin-top: var(--space-2); }
