@@ -1,0 +1,26 @@
+/* Cole Meyer website tokens. Source: tokens.json */
+@font-face{font-family:Jost;src:url('fonts/Jost-Variable-latin.woff2') format('woff2');font-weight:100 900;font-display:swap}
+:root{
+  --yellow: #f4b52e;
+  --cream: #fbeccb;
+  --ink: #2c1a44;
+  --plum: #3b2358;
+  --burgundy: #8c2450;
+  --red: #d9432f;
+  --red-deep: #b93221;
+  --orange: #ee7d2b;
+  --sand: #f7dca0;
+  --space-1: 8px;
+  --space-2: 14px;
+  --space-3: 28px;
+  --space-4: 44px;
+  --space-5: 72px;
+  --space-6: 104px;
+  --gutter: 60px;
+  --content-width: 1320px;
+  --radius-0: 0px;
+  --rule: 2px;
+  --rule-strong: 3px;
+  --rule-heavy: 8px;
+  --font-sans: Jost, Futura, "Century Gothic", Arial, sans-serif;
+}

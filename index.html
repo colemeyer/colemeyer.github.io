@@ -1,48 +1,169 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Cole Meyer</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Cole Meyer builds far-ultraviolet instruments for astrophysics at the University of Arizona.">
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-    <link rel="icon" type="image/png" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="stylesheet" href="tokens.css">
+    <link rel="stylesheet" href="components/bundle.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
-
-<body>
-    <!-- Tags for layouts: div, header, nav, section, footer -->
-    <header>
-        <nav>
-            <ul>
-                <li class="cole-meyer"><a href="index.html">Cole Meyer</a></li>
-                <li><a href="index.html" class="active">About Me</a></li>
-                <li><a href="pages/research.html">Research</a></li>
-                <li><a href="pages/publications.html">Publications</a></li>
-                <li><a href="pages/cv.html">CV</a></li>
-                <li><a href="pages/outreach.html">Outreach</a></li>
-                <li><a href="pages/sophie.html">Sophie</a></li>
-            </ul>
+<body class="cm">
+<header class="home-header on-yellow" id="top">
+    <div class="cm-wrap nav-bar">
+        <nav class="cm-nav" aria-label="Main">
+            <a href="#top">Cole Meyer</a>
+            <a href="#research">Research</a>
+            <a href="#explainers">Explainers</a>
+            <a href="#papers">Papers</a>
+            <a href="#about">About</a>
         </nav>
-        <h1 class="greeting">Hi, I'm Cole Meyer.</h1>
-        <h6 class="greeting"><a href="https://www.name-coach.com/cole-meyer-24802701-8195-478b-be73-ba66d289c1d4" target="_blank">(how to pronounce my name)</a></h6>
-    </header>
-    
-    <div class="divider-top"></div>
+    </div>
+    <div class="photon-host" id="hero"><div class="cm-wrap">
+        <div class="cm-hero-text">
+            <h1 class="cm-name"><span data-quiet="title">Cole</span><br><span data-quiet="title">Meyer</span></h1>
+            <p class="cm-lede" data-quiet>I build far-ultraviolet instruments, and the models that predict their sensitivities.</p>
+        </div>
+        <div class="cm-hero-foot">
+            <p class="cm-small" data-quiet>Each dot is one simulated photon. They build up the stripes my spectrometers measure, then the detector reads them out.</p>
+            <button type="button" class="cm-button cm-button--outline" id="pause">Pause photons</button>
+        </div>
+    </div></div>
+</header>
 
-    <section class="about-me">
-        <figure>
-            <img class="about-me-pic" src="images/profilepic.jpeg" alt="profile picture">
-            <figcaption class="about-me-pic">Credit: Danya Alboslani</figcaption>
-        </figure>
-        <div class="about-me-spacer"></div>
-        <p>
-            I am a third-year Ph.D. candidate in the <a href="https://www.lpl.arizona.edu" target="_blank">Lunar and Planetary Laboratory</a> at the University of Arizona on an <a href="https://www.nsfgrfp.org" target="_blank">NSF Graduate Research Fellowship</a> and <a href="https://spacegrant.arizona.edu/students/u-fellowships" target="_blank">Arizona/NASA Space Grant Fellowship</a> under the advisorship of Walt Harris. I am currently lead graduate student on the Spatial Heterodyne Interferometric Molecular Cloud Observer (SHIMCO) sounding rocket mission.
-            <br><br>
-            I earned my A.B. in <a href="https://web.astro.princeton.edu" target="_blank">Astrophysical Sciences</a> with honors at Princeton University. My senior thesis work, entitled "Thermal Imagery of Callisto Using ALMA Calibrator Data," was completed under the supervision of Professor Chris Chyba, Professor Katherine de Kleer, and Dr. Maria Camarca.
-            <br><br>
-            Outside research, I have a keen interest in educating the public and inspiring young people to pursue STEM careers. For instance, I am currently a graduate instructor with the <a href="https://www.google.com/search?client=safari&rls=en&q=ua+sky+school&ie=UTF-8&oe=UTF-8" target="_blank">University of Arizona Sky School</a> and recently co-founded the Other Worlds program designed to develop and deliver astrobiology-focused curricula to students in the Pima County juvenile detention center.
-        </p>
-    </section>
+<main>
+<section class="cm-band" id="research">
+    <div class="cm-wrap">
+        <div class="two-up research-intro">
+            <h2 class="cm-heading">Research</h2>
+            <p class="cm-lede">I build instruments for ultraviolet astrophysics at the University of Arizona. I work on sounding rockets and space telescopes that study molecular hydrogen, the raw material of stars.</p>
+        </div>
+        <div class="cm-covers">
+            <article class="cm-cover">
+                <a href="pages/shimco.html" class="cover-light"><img src="assets/Covers/cover-shimco.svg" alt=""><h3>SHIMCO</h3></a>
+                <p>A sounding rocket spectrometer built to catch ultraviolet light from molecular hydrogen in the Rho Ophiuchi cloud. I’m the lead graduate student.</p>
+            </article>
+            <article class="cm-cover">
+                <a class="cover-light"><img src="assets/Covers/cover-eos.svg" alt=""><h3>Eos</h3></a>
+                <p>A proposed NASA Small Explorer telescope led by Erika Hamden. I led the model of glowing hydrogen and the pipeline that turns spectra into gas properties.</p>
+            </article>
+            <article class="cm-cover">
+                <a><img src="assets/Covers/cover-two-bands.svg" alt=""><h3>Two bands<br>at once</h3></a>
+                <p>One compact spectrometer that records two separate wavelength bands at once. We are driving it towards first light in our lab.</p>
+            </article>
+            <article class="cm-cover">
+                <a><img src="assets/Covers/cover-sky-maps.svg" alt=""><h3>Hydrogen<br>sky maps</h3></a>
+                <p>Maps of glowing molecular hydrogen from FIMS/SPEAR, and a zoomable ultraviolet atlas built from GALEX images.</p>
+            </article>
+        </div>
+    </div>
+</section>
 
-    <div class="divider-bottom"></div>
+<section class="cm-split on-plum">
+    <div class="feature-text">
+        <h2 class="cm-heading">SHIMCO</h2>
+        <p class="cm-lede">A sounding rocket spectrometer built to catch ultraviolet light from molecular hydrogen in the Rho Ophiuchi cloud.</p>
+        <dl class="cm-facts">
+            <dt>Vehicle</dt><dd>NASA sounding rocket</dd>
+            <dt>Instrument</dt><dd>Spatial heterodyne spectrometer</dd>
+            <dt>Target</dt><dd>Rho Ophiuchi cloud</dd>
+            <dt>My role</dt><dd>Lead graduate student</dd>
+            <dt>Launch target</dt><dd>June 2028</dd>
+        </dl>
+        <a href="pages/shimco.html" class="cm-button">See how SHIMCO works</a>
+    </div>
+    <div class="cm-photo placeholder on-orange">SHIMCO hardware photo</div>
+</section>
+
+<section class="cm-band on-yellow" id="explainers">
+    <div class="cm-wrap">
+        <h2 class="cm-heading">See the physics</h2>
+        <div class="explainers">
+            <article class="cm-explainer">
+                <h3 class="cm-subheading">Why cold hydrogen glows</h3>
+                <p>A <span class="nowrap">far-ultraviolet</span> photon excites a hydrogen molecule to a higher state. As it <span class="nowrap">de-excites</span> (fluoresces), it glows at infrared and <span class="nowrap">far-ultraviolet</span> wavelengths.</p>
+                <a href="pages/shimco.html#hydrogen-explainer" class="cm-button cm-button--outline">View H<sub>2</sub> fluorescence explainer</a>
+            </article>
+            <article class="cm-explainer">
+                <h3 class="cm-subheading">Turn a color into stripes</h3>
+                <p>Our spectrometer has no moving parts. Each wavelength writes its own stripe pattern on the detector.</p>
+                <a href="pages/shimco.html#fringe-explainer" class="cm-button cm-button--outline">View spectrometer explainer</a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="cm-band" id="papers">
+    <div class="cm-wrap">
+        <div class="row">
+            <h2 class="cm-heading">Papers</h2>
+            <a href="files/CV.pdf">Download my CV</a>
+        </div>
+        <div class="cm-papers papers-list">
+            <a href="https://doi.org/10.1117/12.3104234">
+                <div><strong>Characterization of a symmetric-facet dual-ruled grating for spatial heterodyne spectroscopy</strong><span>Proc. SPIE, first author</span></div>
+                <time>2026</time>
+            </a>
+            <a href="https://doi.org/10.3847/PSJ/ae2eb0">
+                <div><strong>Revealing Callisto’s near-subsurface thermophysical properties with ALMA calibration data</strong><span>Planetary Science Journal, first author</span></div>
+                <time>2026</time>
+            </a>
+            <a href="https://doi.org/10.1117/12.3063925">
+                <div><strong>Advancing remote sensing with SHEUVI: experimental validation of dual-ruled grating for extreme ultraviolet applications</strong><span>Proc. SPIE</span></div>
+                <time>2025</time>
+            </a>
+            <a href="https://doi.org/10.3847/PSJ/ade7ee">
+                <div><strong>A multifrequency global view of Callisto’s thermal properties from ALMA</strong><span>Planetary Science Journal</span></div>
+                <time>2025</time>
+            </a>
+            <a href="https://doi.org/10.3847/2041-8213/acf85e">
+                <div><strong>Estimates of proton and electron heating rates extended to the near-Sun environment</strong><span>Astrophysical Journal Letters, second author</span></div>
+                <time>2023</time>
+            </a>
+        </div>
+        <p class="papers-note">The first SHIMCO paper is submitted, and the dual-bandpass results are in preparation. The full list is on <a href="https://scholar.google.com/citations?hl=en&amp;user=e6gS9_wAAAAJ">Google Scholar</a>.</p>
+    </div>
+</section>
+
+<section class="cm-band on-orange" id="outreach">
+    <div class="cm-wrap two-up outreach">
+        <div class="placeholder on-yellow">Teaching or student photo</div>
+        <div>
+            <h2 class="cm-heading">Other Worlds</h2>
+            <p class="cm-lede">An astrobiology curriculum for students in juvenile detention, <span class="nowrap">co-founded</span> in 2025 and taught with the UA Sky School.</p>
+            <p>I’ve advised five undergraduate and high school researchers. Each one gets a real piece of a real instrument, and credit for the result.</p>
+        </div>
+    </div>
+</section>
+
+<section class="cm-band on-burgundy goals" id="about">
+    <svg viewBox="0 0 1440 620" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><circle cx="1440" cy="620" r="700" fill="#a2303f"/><circle cx="1440" cy="620" r="560" style="fill:var(--red)"/><circle cx="1440" cy="620" r="420" style="fill:var(--orange)"/><circle cx="1440" cy="620" r="280" style="fill:var(--yellow)"/><circle cx="1440" cy="620" r="140" style="fill:var(--cream)"/></svg>
+    <div class="cm-wrap">
+        <p class="cm-statement">I aim to lead a university instrumentation group and, eventually, a NASA mission as principal investigator.</p>
+        <div class="bio">
+            <p>PhD candidate, Lunar and Planetary Laboratory, University of Arizona.</p>
+            <p>NSF Graduate Research Fellow and Arizona/NASA Space Grant Fellow.</p>
+            <p>Before Arizona, I studied astrophysics at Princeton.</p>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="cm-footer on-plum">
+    <div class="cm-wrap">
+        <span>Cole Meyer</span>
+        <!-- Placeholders: add an href to ADS and ORCID when the addresses are ready. -->
+        <a href="mailto:cmmeyer@arizona.edu">cmmeyer@arizona.edu</a>
+        <a href="files/CV.pdf">CV</a>
+        <a>ADS</a>
+        <a>ORCID</a>
+        <a href="https://github.com/colemeyer">GitHub</a>
+    </div>
+</footer>
+<script src="photon-detector.js"></script>
+<script>PhotonDetector.mount('#hero', { button: '#pause' });</script>
 </body>
 </html>

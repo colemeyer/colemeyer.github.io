@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SHIMCO | Cole Meyer</title>
+    <meta name="description" content="SHIMCO is a sounding rocket spectrometer built to catch ultraviolet light from molecular hydrogen in the Rho Ophiuchi cloud.">
+    <link rel="icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+    <link rel="stylesheet" href="../tokens.css">
+    <link rel="stylesheet" href="../components/bundle.css">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="cm">
+<header class="shimco-hero on-plum">
+    <img src="../assets/Illustrations/shimco-landscape.svg" alt="">
+    <div class="cm-wrap">
+        <nav class="cm-nav" aria-label="Main">
+            <a href="../index.html">Cole Meyer</a>
+            <a href="../index.html#research">Research</a>
+            <a href="../index.html#explainers">Explainers</a>
+            <a href="../index.html#papers">Papers</a>
+            <a href="../index.html#about">About</a>
+        </nav>
+        <h1 class="cm-page-title">SHIMCO</h1>
+        <p class="cm-lede">A sounding rocket spectrometer built to catch ultraviolet light from molecular hydrogen in the Rho Ophiuchi cloud.</p>
+    </div>
+</header>
+
+<main>
+<section class="on-yellow">
+    <div class="cm-wrap"><dl class="fact-strip">
+        <div><dt>Vehicle</dt><dd>NASA sounding rocket</dd></div>
+        <div><dt>Instrument</dt><dd>Spatial heterodyne spectrometer</dd></div>
+        <div><dt>Target</dt><dd>Rho Ophiuchi cloud</dd></div>
+        <div><dt>My role</dt><dd>Lead graduate student</dd></div>
+        <div><dt>Launch target</dt><dd>June 2028</dd></div>
+    </dl></div>
+</section>
+
+<section class="cm-band on-sand" id="hydrogen-explainer">
+    <div class="cm-wrap explainer-band">
+        <h2 class="cm-heading">Why molecular hydrogen</h2>
+        <p class="cm-lede">Stars form in cold clouds of molecular hydrogen that barely shine.</p>
+        <div class="explainer-text">
+            <p>Where a hot young star lights the edge of a cloud, the hydrogen glows in the ultraviolet. That glow carries the gas’s temperature, its history, and whether the cloud is growing or being torn apart.</p>
+            <p>A <span class="nowrap">far-ultraviolet</span> photon excites a hydrogen molecule to a higher state. As it <span class="nowrap">de-excites</span> (fluoresces), it glows at infrared and <span class="nowrap">far-ultraviolet</span> wavelengths.</p>
+        </div>
+        <noscript><p>This animation needs JavaScript.</p></noscript>
+        <div class="fluorescence on-cream" data-fluorescence hidden>
+            <div class="fl-stage">
+                <svg class="fl-scene" viewBox="0 0 600 612" role="img" aria-label="A hydrogen molecule absorbs a far-ultraviolet photon, then gives off one far-ultraviolet photon and six infrared photons. Each photon lands on its line in a spectrum."></svg>
+                <svg class="fl-levels" viewBox="-8 0 348 612" role="img" aria-label="Energy levels of the hydrogen molecule. The occupied level is bold, and arrows show each jump."></svg>
+            </div>
+            <p class="fl-caption"></p>
+            <div class="explainer-actions">
+                <button type="button" class="cm-button cm-button--outline" data-play>Pause</button>
+                <button type="button" class="cm-button cm-button--outline" data-back>Previous step</button>
+                <button type="button" class="cm-button cm-button--outline" data-next>Next step</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cm-band on-burgundy" id="fringe-explainer">
+    <div class="cm-wrap explainer-band">
+        <h2 class="cm-heading">How it works</h2>
+        <p class="cm-lede">Our spectrometer has no moving parts. Each wavelength writes its own stripe pattern on the detector.</p>
+        <div class="explainer-text">
+            <p>Light strikes a grating, which splits it into two beams. The beams travel the same loop of mirrors in opposite directions and meet again at the grating. There they interfere and make stripes. A Fourier transform turns the stripes back into a spectrum.</p>
+            <p>The light only reflects, so no ultraviolet is lost passing through glass. Both beams share one path, which keeps them steady.</p>
+        </div>
+        <noscript><p>The fringe maker needs JavaScript.</p></noscript>
+        <div class="fringe-maker on-cream" data-fringe-maker hidden>
+            <div class="fm-stage">
+                <svg class="fm-optics" role="img" aria-label="Beam paths through the spectrometer. A grating splits the light into two beams that circle the mirrors in opposite directions, return to the grating, and overlap on the detector."></svg>
+                <canvas class="fm-detector" role="img" aria-label="Detector image"></canvas>
+            </div>
+            <svg class="fm-spectrum" role="img" aria-label="Example spectrum of glowing hydrogen, with bright lines at 1578 and 1608 angstroms and a marker at the chosen wavelength"></svg>
+            <input type="range" id="fm-wavelength" aria-label="Wavelength">
+            <p class="fm-readout"></p>
+            <div class="explainer-actions">
+                <label for="fm-wavelength">Drag to change the wavelength</label>
+                <button type="button" class="cm-button cm-button--outline" data-go="1578">Bright line at 1578 Å</button>
+                <button type="button" class="cm-button cm-button--outline" data-go="1588">No stripes</button>
+                <button type="button" class="cm-button cm-button--outline" data-go="1608">Bright line at 1608 Å</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cm-band what-i-do">
+    <div class="cm-wrap"><h2 class="cm-heading">What I do</h2></div>
+</section>
+<section class="cm-tiles">
+    <div class="on-red-deep"><h3>Decide what it can see</h3><p>I wrote the sensitivity model and noise budget that connect a faint cloud to a detection.</p></div>
+    <div class="on-orange"><h3>Choose where to point</h3><p>I used archival ultraviolet sky maps and hydrogen models to rank targets across the whole sky.</p></div>
+    <div class="on-burgundy"><h3>Model the detector</h3><p>I simulate the camera’s noise photon by photon, and I built the method that rejects cosmic rays.</p></div>
+    <div class="on-plum"><h3>Build and align it</h3><p>I’ll lead much of the optical fabrication, assembly, and alignment.</p></div>
+</section>
+<section class="photo-row">
+    <div class="placeholder on-yellow">Assembly photo</div>
+    <div class="placeholder on-sand">Grating photo</div>
+    <div class="placeholder on-orange">Team photo</div>
+</section>
+
+<section class="cm-band">
+    <div class="cm-wrap row">
+        <h2 class="cm-heading">Next: two bands at once</h2>
+        <a href="../index.html#research">All research</a>
+    </div>
+</section>
+</main>
+
+<footer class="cm-footer on-plum">
+    <div class="cm-wrap">
+        <span>Cole Meyer</span>
+        <!-- Placeholders: add an href to ADS and ORCID when the addresses are ready. -->
+        <a href="mailto:cmmeyer@arizona.edu">cmmeyer@arizona.edu</a>
+        <a href="../files/CV.pdf">CV</a>
+        <a>ADS</a>
+        <a>ORCID</a>
+        <a href="https://github.com/colemeyer">GitHub</a>
+    </div>
+</footer>
+<script src="../fluorescence.js"></script>
+<script src="../fringe-maker.js"></script>
+</body>
+</html>
