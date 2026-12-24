@@ -45,9 +45,12 @@ body { margin: 0; }
   .about-photo { min-height: 600px; }
   .about-photo + .feature-text { align-self: center; }
   /* a narrower photo column keeps both the rocket and the crowd in view */
-  .launch-split { grid-template-columns: minmax(0, 1fr) min(50%, 560px); }
+  .launch-split { grid-template-columns: minmax(0, 1fr) min(50%, clamp(560px, 38vw, 660px)); }
   .launch-photo { min-height: 720px; }
-  .launch-split > .feature-text { align-self: center; }
+  .launch-photo img { flex: 1 0 auto; aspect-ratio: 4 / 5; }
+  .launch-split .cm-facts { max-width: 720px; }
+  /* the text starts on the same left edge as the rest of the page */
+  .launch-split > .feature-text { align-self: center; justify-self: stretch; max-width: none; padding-left: max(clamp(20px, 4.5vw, 60px), (100vw - 1200px) / 2); }
 }
 .goals { position: relative; }
 .goals > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
